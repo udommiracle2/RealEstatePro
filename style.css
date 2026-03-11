@@ -1,0 +1,59 @@
+:root {
+    font-family: system-ui, Plus Jakarta Sans, Helvetica, Arial, sans-serif;
+    --btnBackground: #894d15;
+    --title: #bb6a34;
+    --btnColor: #ffff;
+    --fontColor: #101010;
+
+
+}
+
+h1 {
+    font-weight: 700;
+    font-family: "Playfair Display", serif;
+    font-size: 70px;
+    color: var(--fontColor);
+}
+
+h2 {
+    font-weight: 600;
+    font-family: "Playfair Display", serif;
+    font-size: 50px;
+    color: var(--fontColor);
+}
+
+h3 {
+    font-weight: 600;
+    font-family: "Playfair Display", serif;
+    font-size: 35px;
+    color: var(--fontColor);
+}
+
+a {
+    text-decoration: none;
+}
+
+p {
+    font-size: 20px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+li {
+    list-style: none;
+}
+
+button {
+    padding: 15px;
+    border: none;
+    background: var(--btnBackground);
+    color: var(--btnColor);
+    text-align: center;
+    font-size: 16px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
